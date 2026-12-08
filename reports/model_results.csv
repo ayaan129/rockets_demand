@@ -1,0 +1,4 @@
+model,MAE_fans,MAE_fill_pct,at_risk_games_actual,at_risk_flagged,at_risk_precision,at_risk_recall
+Baseline (tier average),696,3.85,0,15,0.0,0.0
+Ridge regression,450,2.49,0,7,0.0,0.0
+XGBoost,543,3.01,0,8,0.0,0.0
